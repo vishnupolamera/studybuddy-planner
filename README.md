@@ -1,6 +1,6 @@
 1. Project Description
 StudyBuddy Planner is a simple web application that helps students manage their daily study tasks. Students can add tasks, select subjects, set due dates, and track their study progress.
-
+### project link=https://vishnupolamera.github.io/studybuddy-planner/
 The application uses Supabase to store task details in a database.
 2. Features
 - Add new study tasks.
